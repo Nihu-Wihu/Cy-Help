@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <title>Breach Bot</title>
+  <script src="https://jsdelivr.net"></script>
   <link rel="stylesheet" href="https://pyscript.net" />
   <script type="module" src="https://pyscript.net"></script>
   <style>
@@ -18,9 +19,9 @@
       width: 650px;
       height: 450px;
       border-radius: 10px;
+      overflow: hidden;
       box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
-      --xterm-bg: #ffffff;
-      --xterm-fg: #111111;
+      filter: invert(1) hue-rotate(180deg);
     }
   </style>
 </head>
