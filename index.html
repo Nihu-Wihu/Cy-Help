@@ -5,8 +5,26 @@
   <title>Breach Bot</title>
   <link rel="stylesheet" href="https://pyscript.net" />
   <script type="module" src="https://pyscript.net"></script>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #f3f4f6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    py-terminal {
+      width: 650px;
+      height: 450px;
+      border-radius: 10px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+      --xterm-bg: #ffffff;
+      --xterm-fg: #111111;
+    }
+  </style>
 </head>
 <body>
-  <script type="py" src="./main.py" terminal></script>
+  <script type="py" src="./main.py" terminal worker></script>
 </body>
 </html>
