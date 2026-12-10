@@ -5,6 +5,9 @@ Demo --> https://nihu-wihu.github.io/Cy-Help/
 
 <img width="565" height="250" alt="Screenshot2026-11-29130140" src="https://github.com/user-attachments/assets/9be356ce-3917-4649-90a7-2e6d017382e7" />
 
+### Hours
+I wasn't sure whether research time should be accounted for in the hours log, so I just left it out.
+
 ### Project Requirements
 This project includes:
 - Print statements using string concatenation.
